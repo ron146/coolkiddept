@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CoolKidDept. — Admin Orders</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #050505;
+            color: #eee;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            padding: 20px;
+            border-bottom: 2px solid #777;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background: linear-gradient(
+                to bottom,
+                #eee,
+                #777,
+                #222
+            );
+
+            color: #111;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: Impact, Arial Black, sans-serif;
+            letter-spacing: 3px;
+        }
+
+        header a {
+            color: #111;
+            font-weight: bold;
+            text-decoration: none;
+            background: #eee;
+            padding: 8px 12px;
+            border: 1px solid #555;
+        }
+
+        main {
+            width: 95%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        .order {
+            margin-bottom: 20px;
+            padding: 20px;
+            border: 1px solid #777;
+            background: #111;
+        }
+
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #555;
+            padding-bottom: 12px;
+            margin-bottom: 15px;
+        }
+
+        .order-number {
+            color: #bff6ff;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .paid {
+            color: #8affb0;
+            font-weight: bold;
+        }
+
+        .pending {
+            color: #ffb9db;
+            font-weight: bold;
+        }
+
+        .details {
+            line-height: 1.8;
+        }
+
+        .items {
+            margin-top: 15px;
+            padding: 15px;
+            background: #050505;
+            border: 1px solid #444;
+        }
+
+        .order-products {
+            margin-top: 15px;
+        }
+
+        .order-product {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            padding: 10px;
+            margin-bottom: 10px;
+
+            background: #111;
+            border: 1px solid #333;
+        }
+
+        .product-image img {
+            width: 90px;
+            height: 90px;
+
+            object-fit: contain;
+
+            background: white;
+            border: 1px solid #555;
+
+            display: block;
+        }
+
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .product-info strong {
+            color: #bff6ff;
+            font-size: 17px;
+        }
+
+        .product-info span {
+            color: #ccc;
+        }
+
+        .total {
+            margin-top: 15px;
+            color: #ffb9db;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .empty {
+            padding: 50px;
+            text-align: center;
+            border: 1px solid #555;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>COOLKIDDEPT. ADMIN</h1>
+
+    <a href="/admin/logout">
+        LOG OUT
+    </a>
+
+</header>
+
+
+<main>
+
+    <h2>★ CUSTOMER ORDERS ★</h2>
+
+
+    {% if orders %}
+
+        {% for order in orders %}
+
+            <div class="order">
+
+
+                <div class="order-header">
+
+                    <div class="order-number">
+                        ORDER #{{ order.order_id }}
+                    </div>
+
+                    {% if order.payment_status == "PAID" %}
+
+                        <div class="paid">
+                            PAYMENT: PAID ✓
+                        </div>
+
+                    {% else %}
+
+                        <div class="pending">
+                            PAYMENT: {{ order.payment_status }}
+                        </div>
+
+                    {% endif %}
+
+                </div>
+
+
+                <div class="details">
+
+                    <strong>DATE:</strong>
+                    {{ order.date }}
+
+                    <br>
+
+                    <strong>NAME:</strong>
+                    {{ order.name }}
+
+                    <br>
+
+                    <strong>PHONE:</strong>
+                    {{ order.phone }}
+
+                    <br>
+
+                    <strong>ADDRESS:</strong>
+                    {{ order.address }}
+
+                </div>
+
+
+                <div class="items">
+
+                    <strong>ITEMS ORDERED:</strong>
+
+
+                    <div class="order-products">
+
+
+                        {% if order.products %}
+
+
+                            {% for item in order.products %}
+
+                                <div class="order-product">
+
+
+                                    {% if item.image %}
+
+                                        <div class="product-image">
+
+                                            <img
+                                                src="{{ item.image }}"
+                                                alt="{{ item.productName }}"
+                                            >
+
+                                        </div>
+
+                                    {% endif %}
+
+
+                                    <div class="product-info">
+
+                                        <strong>
+                                            {{ item.productName }}
+                                        </strong>
+
+                                        <span>
+                                            SIZE: {{ item.size }}
+                                        </span>
+
+                                        <span>
+                                            QUANTITY: {{ item.quantity }}
+                                        </span>
+
+                                        <span>
+                                            PRICE: ₹{{ item.price }}
+                                        </span>
+
+                                    </div>
+
+
+                                </div>
+
+                            {% endfor %}
+
+
+                        {% else %}
+
+                            <p>
+                                No product details available for this order.
+                            </p>
+
+                        {% endif %}
+
+
+                    </div>
+
+                </div>
+
+
+                <div class="total">
+
+                    TOTAL: ₹{{ order.total }}
+
+                </div>
+
+
+            </div>
+
+        {% endfor %}
+
+
+    {% else %}
+
+        <div class="empty">
+
+            ★ NO ORDERS YET ★
+
+        </div>
+
+    {% endif %}
+
+
+</main>
+
+
+</body>
+
+</html>
