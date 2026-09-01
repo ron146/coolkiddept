@@ -1,35 +1,41 @@
+```html
 <!DOCTYPE html>
-
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```
-<title>CoolKidDept. — Dress Like a Cool Kid</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet"
-      href="{{ url_for('static', filename='css/style.css') }}">
-```
+    <title>CoolKidDept. — Dress Like a Cool Kid</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
 
 </head>
 
 <body>
 
-```
 <!-- =====================================================
      CINEMATIC INTRO
 ====================================================== -->
 
 <div id="cinematic-intro">
+
     <div class="intro-text">
+
         <span>WELCOME TO</span>
+
         <h1>COOLKIDDEPT.</h1>
 
         <button id="enter-site" type="button">
             ★ ENTER SITE ★
         </button>
+
     </div>
+
 </div>
 
 
@@ -39,8 +45,11 @@
 
 <div class="browser-window">
 
+
     <!-- TITLE BAR -->
+
     <div class="title-bar">
+
         <div class="window-title">
             🌐 CoolKidDept. — Dress Like a Cool Kid
         </div>
@@ -50,34 +59,63 @@
             <span>□</span>
             <span>×</span>
         </div>
+
     </div>
 
 
     <!-- MENU BAR -->
+
     <div class="menu-bar">
+
         <span>File</span>
         <span>Edit</span>
         <span>View</span>
         <span>Favorites</span>
         <span>Tools</span>
         <span>Help</span>
+
     </div>
 
 
     <!-- TOOLBAR -->
+
     <div class="browser-toolbar">
-        <button type="button">← <b>Back</b></button>
-        <button type="button">→ <b>Forward</b></button>
-        <button type="button">🏠 <b>Home</b></button>
-        <button type="button">🔍 <b>Search</b></button>
-        <button type="button">⭐ <b>Favorites</b></button>
-        <button type="button">✉ <b>Mail</b></button>
-        <button type="button">🖨 <b>Print</b></button>
+
+        <button type="button">
+            ← <b>Back</b>
+        </button>
+
+        <button type="button">
+            → <b>Forward</b>
+        </button>
+
+        <button type="button">
+            🏠 <b>Home</b>
+        </button>
+
+        <button type="button">
+            🔍 <b>Search</b>
+        </button>
+
+        <button type="button">
+            ⭐ <b>Favorites</b>
+        </button>
+
+        <button type="button">
+            ✉ <b>Mail</b>
+        </button>
+
+        <button type="button">
+            🖨 <b>Print</b>
+        </button>
+
     </div>
 
 
     <!-- ADDRESS BAR -->
+
     <div class="address-bar">
+
         <span>Address</span>
 
         <div class="address-input">
@@ -87,6 +125,7 @@
         <button class="go-button" type="button">
             Go
         </button>
+
     </div>
 
 
@@ -108,11 +147,15 @@
             </div>
 
             <div class="brand">
-                <h1>COOLKIDDEPT.</h1>
+
+                <h1>
+                    COOLKIDDEPT.
+                </h1>
 
                 <div class="brand-line">
                     ★ DRESS LIKE A COOL KID. ★
                 </div>
+
             </div>
 
             <img
@@ -176,32 +219,39 @@
                 <div class="retro-box">
 
                     <div class="box-title">
+
                         ★ NEW BY CATEGORY
 
                         <span>
                             □ ×
                         </span>
+
                     </div>
 
                     <div class="box-content category-list">
 
-                        <a href="#shop" data-filter="tshirts">
+                        <a href="#shop"
+                           data-filter="tshirts">
                             ★ T-SHIRTS
                         </a>
 
-                        <a href="#shop" data-filter="hoodies">
+                        <a href="#shop"
+                           data-filter="hoodies">
                             ★ HOODIES
                         </a>
 
-                        <a href="#shop" data-filter="jeans">
+                        <a href="#shop"
+                           data-filter="jeans">
                             ★ JEANS
                         </a>
 
-                        <a href="#shop" data-filter="accessories">
+                        <a href="#shop"
+                           data-filter="accessories">
                             ★ ACCESSORIES
                         </a>
 
-                        <a href="#shop" data-filter="all">
+                        <a href="#shop"
+                           data-filter="all">
                             ★ ALL ITEMS
                         </a>
 
@@ -215,11 +265,13 @@
                 <div class="retro-box visitor-box">
 
                     <div class="box-title">
+
                         VISITORS
 
                         <span>
                             □ ×
                         </span>
+
                     </div>
 
                     <div class="box-content">
@@ -257,7 +309,8 @@
 
                 <!-- HERO -->
 
-                <section id="home" class="hero retro-box">
+                <section id="home"
+                         class="hero retro-box">
 
                     <div class="hero-content">
 
@@ -273,7 +326,8 @@
                             COLLECTION
                         </h3>
 
-                        <a href="#shop" class="shop-button">
+                        <a href="#shop"
+                           class="shop-button">
                             SHOP NOW →
                         </a>
 
@@ -293,7 +347,8 @@
                      LATEST DROP
                 ================================================== -->
 
-                <section id="shop" class="latest">
+                <section id="shop"
+                         class="latest">
 
                     <div class="section-title">
                         ★ LATEST DROP ★
@@ -315,9 +370,9 @@
                             <div class="product-image">
 
                                 <img
-    src="{{ url_for('static', filename="images/LDR '94.jpeg") }}"
-    alt="LDR '94"
->
+                                    src="{{ url_for('static', filename="images/LDR '94.jpeg") }}"
+                                    alt="LDR '94"
+                                >
 
                             </div>
 
@@ -486,11 +541,13 @@
                 <div class="retro-box">
 
                     <div class="box-title">
+
                         COOL QUOTE
 
                         <span>
                             □ ×
                         </span>
+
                     </div>
 
                     <div class="box-content quote">
@@ -516,11 +573,13 @@
                 <div class="retro-box">
 
                     <div class="box-title">
+
                         NEWSLETTER
 
                         <span>
                             □ ×
                         </span>
+
                     </div>
 
                     <div class="box-content newsletter">
@@ -545,7 +604,9 @@
                 </div>
 
 
-                <!-- MUSIC -->
+                <!-- =================================================
+                     MUSIC
+                ================================================== -->
 
                 <div class="retro-box music-player">
 
@@ -566,12 +627,27 @@
                         <audio
                             id="background-music"
                             loop
+                            preload="auto"
                         >
+
                             <source
-                                src="{{ url_for('static', filename='music/coolkiddept.mp3') }}"
+                                src="{{ url_for('static', filename='music/CoolKidDept.mp3') }}"
                                 type="audio/mpeg"
                             >
+
                         </audio>
+
+                        <button
+                            id="music-button"
+                            type="button"
+                            style="
+                                margin-top:10px;
+                                padding:8px 14px;
+                                cursor:pointer;
+                            "
+                        >
+                            ▶ PLAY MUSIC
+                        </button>
 
                     </div>
 
@@ -616,8 +692,11 @@
              ABOUT
         ================================================== -->
 
-        <section id="about" class="about-section">
+        <section id="about"
+                 class="about-section">
+
             ★ COOL KIDS OF THE INTERNET ★
+
         </section>
 
 
@@ -625,7 +704,8 @@
              SHOPPING CART
         ================================================== -->
 
-        <section id="cart" class="cart-section retro-box">
+        <section id="cart"
+                 class="cart-section retro-box">
 
             <div class="box-title">
                 ★ YOUR CART ★
@@ -634,14 +714,18 @@
             <div class="box-content">
 
                 <div id="cart-items">
+
                     <p>
                         YOUR CART IS EMPTY ★
                     </p>
+
                 </div>
 
                 <div class="cart-total">
+
                     TOTAL:
                     ₹<span id="cart-total">0</span>
+
                 </div>
 
                 <button
@@ -812,125 +896,225 @@
 
 <script>
 
-    /* =====================================================
-       CART VARIABLES
-    ====================================================== */
 
-    let cart = [];
-    let currentProduct = null;
-    let selectedSize = null;
+/* =====================================================
+   CART VARIABLES
+====================================================== */
 
+let cart = [];
 
-    /* =====================================================
-       GET ELEMENTS
-    ====================================================== */
+let currentProduct = null;
 
-    const enterButton =
-        document.getElementById("enter-site");
-
-    const intro =
-        document.getElementById("cinematic-intro");
-
-    const music =
-        document.getElementById("background-music");
-
-    const cartItems =
-        document.getElementById("cart-items");
-
-    const cartTotal =
-        document.getElementById("cart-total");
-
-    const checkoutButton =
-        document.getElementById("checkout-button");
-
-    const productModal =
-        document.getElementById("product-modal");
-
-    const closeProduct =
-        document.getElementById("close-product");
-
-    const modalMainImage =
-        document.getElementById("modal-main-image");
-
-    const modalProductName =
-        document.getElementById("modal-product-name");
-
-    const modalProductPrice =
-        document.getElementById("modal-product-price");
-
-    const productThumbnails =
-        document.getElementById("product-thumbnails");
-
-    const modalAddCart =
-        document.getElementById("modal-add-cart");
-
-    const selectedSizeDisplay =
-        document.getElementById("selected-size");
+let selectedSize = null;
 
 
-    /* =====================================================
-       ENTER SITE + MUSIC
-    ====================================================== */
+/* =====================================================
+   GET ELEMENTS
+====================================================== */
 
-    if (enterButton) {
+const enterButton =
+    document.getElementById("enter-site");
 
-        enterButton.addEventListener("click", function () {
+const intro =
+    document.getElementById("cinematic-intro");
 
-            if (music) {
+const music =
+    document.getElementById("background-music");
+
+const musicButton =
+    document.getElementById("music-button");
+
+const cartItems =
+    document.getElementById("cart-items");
+
+const cartTotal =
+    document.getElementById("cart-total");
+
+const checkoutButton =
+    document.getElementById("checkout-button");
+
+const productModal =
+    document.getElementById("product-modal");
+
+const closeProduct =
+    document.getElementById("close-product");
+
+const modalMainImage =
+    document.getElementById("modal-main-image");
+
+const modalProductName =
+    document.getElementById("modal-product-name");
+
+const modalProductPrice =
+    document.getElementById("modal-product-price");
+
+const productThumbnails =
+    document.getElementById("product-thumbnails");
+
+const modalAddCart =
+    document.getElementById("modal-add-cart");
+
+const selectedSizeDisplay =
+    document.getElementById("selected-size");
+
+
+/* =====================================================
+   ENTER SITE + MUSIC
+====================================================== */
+
+if (enterButton) {
+
+    enterButton.addEventListener("click", function () {
+
+
+        /* START MUSIC */
+
+        if (music) {
+
+            music.volume = 0.35;
+
+            const playPromise =
+                music.play();
+
+            if (playPromise !== undefined) {
+
+                playPromise
+                    .then(function () {
+
+                        console.log(
+                            "★ MUSIC PLAYING ★"
+                        );
+
+                        if (musicButton) {
+
+                            musicButton.textContent =
+                                "⏸ PAUSE MUSIC";
+
+                        }
+
+                    })
+                    .catch(function (error) {
+
+                        console.log(
+                            "Music blocked:",
+                            error
+                        );
+
+                    });
+
+            }
+
+        }
+
+
+        /* FADE INTRO */
+
+        if (intro) {
+
+            intro.style.animation =
+                "introFade 1.2s ease forwards";
+
+            setTimeout(function () {
+
+                intro.style.display =
+                    "none";
+
+            }, 1200);
+
+        }
+
+    });
+
+}
+
+
+/* =====================================================
+   MUSIC BUTTON
+====================================================== */
+
+if (musicButton && music) {
+
+    musicButton.addEventListener(
+        "click",
+        function () {
+
+
+            if (music.paused) {
 
                 music.volume = 0.35;
 
-                music.play().catch(function (error) {
-                    console.log("Music could not start:", error);
-                });
+                music.play()
+                    .then(function () {
+
+                        musicButton.textContent =
+                            "⏸ PAUSE MUSIC";
+
+                    })
+                    .catch(function (error) {
+
+                        console.log(
+                            "Music could not play:",
+                            error
+                        );
+
+                    });
+
+            } else {
+
+                music.pause();
+
+                musicButton.textContent =
+                    "▶ PLAY MUSIC";
 
             }
 
-            if (intro) {
+        }
+    );
 
-                intro.style.animation =
-                    "introFade 1.2s ease forwards";
-
-                setTimeout(function () {
-
-                    intro.style.display = "none";
-
-                }, 1200);
-
-            }
-
-        });
-
-    }
+}
 
 
-    /* =====================================================
-       PRODUCT CARDS
-    ====================================================== */
+/* =====================================================
+   PRODUCT CARDS
+====================================================== */
 
-    document
-        .querySelectorAll(".product-card")
-        .forEach(function (card) {
+document
+    .querySelectorAll(".product-card")
+    .forEach(function (card) {
 
-            card.addEventListener("click", function () {
+
+        card.addEventListener(
+            "click",
+            function () {
+
 
                 const imageElement =
-                    card.querySelector(".product-image img");
+                    card.querySelector(
+                        ".product-image img"
+                    );
+
 
                 if (!imageElement) {
                     return;
                 }
 
+
                 const name =
                     card.dataset.name;
+
 
                 const price =
                     Number(card.dataset.price);
 
+
                 currentProduct = {
+
                     name: name,
+
                     price: price,
+
                     image: imageElement.src
+
                 };
 
 
@@ -938,11 +1122,16 @@
 
                 selectedSize = null;
 
+
                 document
-                    .querySelectorAll(".size-button")
+                    .querySelectorAll(
+                        ".size-button"
+                    )
                     .forEach(function (button) {
 
-                        button.classList.remove("selected");
+                        button.classList.remove(
+                            "selected"
+                        );
 
                     });
 
@@ -970,7 +1159,9 @@
                 if (modalProductPrice) {
 
                     modalProductPrice.textContent =
-                        price.toLocaleString("en-IN");
+                        price.toLocaleString(
+                            "en-IN"
+                        );
 
                 }
 
@@ -992,22 +1183,30 @@
 
                 if (productThumbnails) {
 
-                    productThumbnails.innerHTML = "";
+                    productThumbnails.innerHTML =
+                        "";
+
 
                     const thumbnail =
-                        document.createElement("img");
+                        document.createElement(
+                            "img"
+                        );
+
 
                     thumbnail.src =
                         currentProduct.image;
 
+
                     thumbnail.alt =
                         name;
+
 
                     thumbnail.addEventListener(
                         "click",
                         function (event) {
 
                             event.stopPropagation();
+
 
                             if (modalMainImage) {
 
@@ -1018,6 +1217,7 @@
 
                         }
                     );
+
 
                     productThumbnails.appendChild(
                         thumbnail
@@ -1030,180 +1230,208 @@
 
                 if (productModal) {
 
-                    productModal.classList.add("active");
-
-                }
-
-            });
-
-        });
-
-
-    /* =====================================================
-       SIZE BUTTONS
-    ====================================================== */
-
-    document
-        .querySelectorAll(".size-button")
-        .forEach(function (button) {
-
-            button.addEventListener(
-                "click",
-                function (event) {
-
-                    event.stopPropagation();
-
-
-                    document
-                        .querySelectorAll(".size-button")
-                        .forEach(function (btn) {
-
-                            btn.classList.remove("selected");
-
-                        });
-
-
-                    button.classList.add("selected");
-
-
-                    selectedSize =
-                        button.dataset.size;
-
-
-                    if (selectedSizeDisplay) {
-
-                        selectedSizeDisplay.textContent =
-                            "SIZE SELECTED: " +
-                            selectedSize +
-                            " ★";
-
-                    }
-
-                }
-            );
-
-        });
-
-
-    /* =====================================================
-       ADD TO CART
-    ====================================================== */
-
-    if (modalAddCart) {
-
-        modalAddCart.addEventListener(
-            "click",
-            function (event) {
-
-                event.stopPropagation();
-
-
-                if (!currentProduct) {
-                    return;
-                }
-
-
-                if (!selectedSize) {
-
-                    alert("PLEASE SELECT A SIZE ★");
-
-                    return;
-
-                }
-
-
-                const existingProduct =
-                    cart.find(function (item) {
-
-                        return (
-                            item.productName === currentProduct.name &&
-                            item.size === selectedSize
-                        );
-
-                    });
-
-
-                if (existingProduct) {
-
-                    existingProduct.quantity++;
-
-                } else {
-
-                    cart.push({
-
-                        productName:
-                            currentProduct.name,
-
-                        size:
-                            selectedSize,
-
-                        price:
-                            currentProduct.price,
-
-                        image:
-                            currentProduct.image,
-
-                        quantity: 1
-
-                    });
-
-                }
-
-
-                updateCart();
-
-
-                if (productModal) {
-
-                    productModal.classList.remove("active");
+                    productModal.classList.add(
+                        "active"
+                    );
 
                 }
 
             }
         );
 
+    });
+
+
+/* =====================================================
+   SIZE BUTTONS
+====================================================== */
+
+document
+    .querySelectorAll(".size-button")
+    .forEach(function (button) {
+
+
+        button.addEventListener(
+            "click",
+            function (event) {
+
+
+                event.stopPropagation();
+
+
+                document
+                    .querySelectorAll(
+                        ".size-button"
+                    )
+                    .forEach(function (btn) {
+
+                        btn.classList.remove(
+                            "selected"
+                        );
+
+                    });
+
+
+                button.classList.add(
+                    "selected"
+                );
+
+
+                selectedSize =
+                    button.dataset.size;
+
+
+                if (selectedSizeDisplay) {
+
+                    selectedSizeDisplay.textContent =
+                        "SIZE SELECTED: " +
+                        selectedSize +
+                        " ★";
+
+                }
+
+            }
+        );
+
+    });
+
+
+/* =====================================================
+   ADD TO CART
+====================================================== */
+
+if (modalAddCart) {
+
+    modalAddCart.addEventListener(
+        "click",
+        function (event) {
+
+
+            event.stopPropagation();
+
+
+            if (!currentProduct) {
+                return;
+            }
+
+
+            if (!selectedSize) {
+
+                alert(
+                    "PLEASE SELECT A SIZE ★"
+                );
+
+                return;
+
+            }
+
+
+            const existingProduct =
+                cart.find(function (item) {
+
+                    return (
+                        item.productName ===
+                            currentProduct.name
+                        &&
+                        item.size ===
+                            selectedSize
+                    );
+
+                });
+
+
+            if (existingProduct) {
+
+                existingProduct.quantity++;
+
+            } else {
+
+                cart.push({
+
+                    productName:
+                        currentProduct.name,
+
+                    size:
+                        selectedSize,
+
+                    price:
+                        currentProduct.price,
+
+                    image:
+                        currentProduct.image,
+
+                    quantity: 1
+
+                });
+
+            }
+
+
+            updateCart();
+
+
+            if (productModal) {
+
+                productModal.classList.remove(
+                    "active"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+
+/* =====================================================
+   UPDATE CART
+====================================================== */
+
+function updateCart() {
+
+
+    if (!cartItems || !cartTotal) {
+        return;
     }
 
 
-    /* =====================================================
-       UPDATE CART
-    ====================================================== */
-
-    function updateCart() {
-
-        if (!cartItems || !cartTotal) {
-            return;
-        }
+    cartItems.innerHTML = "";
 
 
-        cartItems.innerHTML = "";
+    if (cart.length === 0) {
+
+        cartItems.innerHTML =
+            "<p>YOUR CART IS EMPTY ★</p>";
+
+        cartTotal.textContent =
+            "0";
+
+        return;
+
+    }
 
 
-        if (cart.length === 0) {
-
-            cartItems.innerHTML =
-                "<p>YOUR CART IS EMPTY ★</p>";
-
-            cartTotal.textContent = "0";
-
-            return;
-
-        }
+    let total = 0;
 
 
-        let total = 0;
+    cart.forEach(
+        function (item, index) {
 
-
-        cart.forEach(function (item, index) {
 
             const itemTotal =
-                item.price * item.quantity;
+                item.price *
+                item.quantity;
+
 
             total += itemTotal;
 
 
             const cartItem =
-                document.createElement("div");
+                document.createElement(
+                    "div"
+                );
+
 
             cartItem.className =
                 "cart-item";
@@ -1212,23 +1440,38 @@
             /* IMAGE */
 
             const image =
-                document.createElement("img");
+                document.createElement(
+                    "img"
+                );
+
 
             image.src =
                 item.image;
 
+
             image.alt =
                 item.productName;
 
-            image.style.width = "70px";
-            image.style.height = "70px";
-            image.style.objectFit = "cover";
+
+            image.style.width =
+                "70px";
+
+
+            image.style.height =
+                "70px";
+
+
+            image.style.objectFit =
+                "cover";
 
 
             /* TEXT */
 
             const productText =
-                document.createElement("p");
+                document.createElement(
+                    "p"
+                );
+
 
             productText.innerHTML =
                 "★ " +
@@ -1236,7 +1479,9 @@
                 "<br>SIZE: " +
                 item.size +
                 "<br>₹" +
-                item.price.toLocaleString("en-IN") +
+                item.price.toLocaleString(
+                    "en-IN"
+                ) +
                 " × " +
                 item.quantity;
 
@@ -1244,9 +1489,14 @@
             /* REMOVE BUTTON */
 
             const removeButton =
-                document.createElement("button");
+                document.createElement(
+                    "button"
+                );
 
-            removeButton.type = "button";
+
+            removeButton.type =
+                "button";
+
 
             removeButton.textContent =
                 "REMOVE";
@@ -1256,183 +1506,237 @@
                 "click",
                 function () {
 
-                    removeFromCart(index);
+                    removeFromCart(
+                        index
+                    );
 
                 }
             );
 
 
-            cartItem.appendChild(image);
-
-            cartItem.appendChild(productText);
-
-            cartItem.appendChild(removeButton);
-
-            cartItems.appendChild(cartItem);
-
-        });
+            cartItem.appendChild(
+                image
+            );
 
 
-        cartTotal.textContent =
-            total.toLocaleString("en-IN");
-
-    }
-
-
-    /* =====================================================
-       REMOVE FROM CART
-    ====================================================== */
-
-    function removeFromCart(index) {
-
-        cart.splice(index, 1);
-
-        updateCart();
-
-    }
+            cartItem.appendChild(
+                productText
+            );
 
 
-    /* =====================================================
-       CLOSE PRODUCT POPUP
-    ====================================================== */
+            cartItem.appendChild(
+                removeButton
+            );
 
-    if (closeProduct) {
 
-        closeProduct.addEventListener(
-            "click",
-            function (event) {
+            cartItems.appendChild(
+                cartItem
+            );
 
-                event.stopPropagation();
+        }
+    );
 
-                if (productModal) {
 
-                    productModal.classList.remove("active");
-
-                }
-
-            }
+    cartTotal.textContent =
+        total.toLocaleString(
+            "en-IN"
         );
 
-    }
+}
 
 
-    /* =====================================================
-       CLICK OUTSIDE POPUP
-    ====================================================== */
+/* =====================================================
+   REMOVE FROM CART
+====================================================== */
 
-    if (productModal) {
+function removeFromCart(index) {
 
-        productModal.addEventListener(
-            "click",
-            function (event) {
+    cart.splice(
+        index,
+        1
+    );
 
-                if (event.target === productModal) {
+    updateCart();
 
-                    productModal.classList.remove("active");
-
-                }
-
-            }
-        );
-
-    }
+}
 
 
-    /* =====================================================
-       ESC KEY
-    ====================================================== */
+/* =====================================================
+   CLOSE PRODUCT POPUP
+====================================================== */
 
-    document.addEventListener(
-        "keydown",
+if (closeProduct) {
+
+    closeProduct.addEventListener(
+        "click",
         function (event) {
 
-            if (event.key === "Escape") {
 
-                if (productModal) {
+            event.stopPropagation();
 
-                    productModal.classList.remove("active");
 
-                }
+            if (productModal) {
+
+                productModal.classList.remove(
+                    "active"
+                );
 
             }
 
         }
     );
 
-
-    /* =====================================================
-       CATEGORY FILTER
-    ====================================================== */
-
-    document
-        .querySelectorAll(".category-list a[data-filter]")
-        .forEach(function (link) {
-
-            link.addEventListener(
-                "click",
-                function () {
-
-                    const filter =
-                        link.dataset.filter;
+}
 
 
-                    document
-                        .querySelectorAll(".product-card")
-                        .forEach(function (card) {
+/* =====================================================
+   CLICK OUTSIDE POPUP
+====================================================== */
+
+if (productModal) {
+
+    productModal.addEventListener(
+        "click",
+        function (event) {
+
+
+            if (
+                event.target ===
+                productModal
+            ) {
+
+                productModal.classList.remove(
+                    "active"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+
+/* =====================================================
+   ESC KEY
+====================================================== */
+
+document.addEventListener(
+    "keydown",
+    function (event) {
+
+
+        if (event.key === "Escape") {
+
+            if (productModal) {
+
+                productModal.classList.remove(
+                    "active"
+                );
+
+            }
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   CATEGORY FILTER
+====================================================== */
+
+document
+    .querySelectorAll(
+        ".category-list a[data-filter]"
+    )
+    .forEach(function (link) {
+
+
+        link.addEventListener(
+            "click",
+            function () {
+
+
+                const filter =
+                    link.dataset.filter;
+
+
+                document
+                    .querySelectorAll(
+                        ".product-card"
+                    )
+                    .forEach(
+                        function (card) {
+
 
                             if (
-                                filter === "all" ||
-                                card.dataset.category === filter
+                                filter ===
+                                    "all"
+                                ||
+                                card.dataset.category ===
+                                    filter
                             ) {
 
-                                card.style.display = "";
+                                card.style.display =
+                                    "";
 
                             } else {
 
-                                card.style.display = "none";
+                                card.style.display =
+                                    "none";
 
                             }
 
-                        });
+                        }
+                    );
+
+            }
+        );
+
+    });
+
+
+/* =====================================================
+   CHECKOUT
+====================================================== */
+
+if (checkoutButton) {
+
+    checkoutButton.addEventListener(
+        "click",
+        function () {
+
+
+            if (cart.length === 0) {
+
+                alert(
+                    "YOUR CART IS EMPTY ★"
+                );
+
+                return;
+
+            }
+
+
+            let total = 0;
+
+
+            cart.forEach(
+                function (item) {
+
+                    total +=
+                        item.price *
+                        item.quantity;
 
                 }
             );
 
-        });
 
-
-    /* =====================================================
-       CHECKOUT
-    ====================================================== */
-
-    if (checkoutButton) {
-
-        checkoutButton.addEventListener(
-            "click",
-            function () {
-
-                if (cart.length === 0) {
-
-                    alert("YOUR CART IS EMPTY ★");
-
-                    return;
-
-                }
-
-
-                let total = 0;
-
-                cart.forEach(function (item) {
-
-                    total +=
-                        item.price * item.quantity;
-
-                });
-
-
-                const items =
-                    JSON.stringify(
-                        cart.map(function (item) {
+            const items =
+                JSON.stringify(
+                    cart.map(
+                        function (item) {
 
                             return {
 
@@ -1453,195 +1757,209 @@
 
                             };
 
-                        })
-                    );
+                        }
+                    )
+                );
 
 
-                /* CREATE CHECKOUT FORM */
+            /* CREATE CHECKOUT FORM */
 
-                const checkoutForm =
-                    document.createElement("form");
-
-                checkoutForm.method = "POST";
-
-                checkoutForm.action = "/order";
+            const checkoutForm =
+                document.createElement(
+                    "form"
+                );
 
 
-                /* CHECKOUT HTML */
+            checkoutForm.method =
+                "POST";
 
-                checkoutForm.innerHTML = `
+
+            checkoutForm.action =
+                "/order";
+
+
+            /* CHECKOUT HTML */
+
+            checkoutForm.innerHTML = `
+
+                <div style="
+                    position:fixed;
+                    inset:0;
+                    z-index:100000;
+                    background:rgba(0,0,0,0.85);
+                    display:flex;
+                    align-items:center;
+                    justify-content:center;
+                ">
 
                     <div style="
-                        position:fixed;
-                        inset:0;
-                        z-index:100000;
-                        background:rgba(0,0,0,0.85);
-                        display:flex;
-                        align-items:center;
-                        justify-content:center;
+                        width:90%;
+                        max-width:450px;
+                        padding:20px;
+                        background:#111;
+                        border:2px solid #aaa;
+                        color:white;
+                        box-shadow:0 0 30px rgba(255,255,255,0.2);
+                        max-height:90vh;
+                        overflow-y:auto;
                     ">
 
-                        <div style="
-                            width:90%;
-                            max-width:450px;
-                            padding:20px;
-                            background:#111;
-                            border:2px solid #aaa;
-                            color:white;
-                            box-shadow:0 0 30px rgba(255,255,255,0.2);
-                            max-height:90vh;
-                            overflow-y:auto;
-                        ">
+                        <h2 style="text-align:center;">
+                            ★ CHECKOUT ★
+                        </h2>
 
-                            <h2 style="text-align:center;">
-                                ★ CHECKOUT ★
-                            </h2>
+                        <p>NAME</p>
 
-                            <p>NAME</p>
+                        <input
+                            name="name"
+                            required
+                            style="width:100%;padding:10px;"
+                        >
 
-                            <input
-                                name="name"
-                                required
-                                style="width:100%;padding:10px;"
-                            >
+                        <p>PHONE NUMBER</p>
 
-                            <p>PHONE NUMBER</p>
+                        <input
+                            name="phone"
+                            type="tel"
+                            required
+                            style="width:100%;padding:10px;"
+                        >
 
-                            <input
-                                name="phone"
-                                type="tel"
-                                required
-                                style="width:100%;padding:10px;"
-                            >
+                        <p>DELIVERY ADDRESS</p>
 
-                            <p>DELIVERY ADDRESS</p>
+                        <textarea
+                            name="address"
+                            required
+                            style="
+                                width:100%;
+                                padding:10px;
+                                min-height:80px;
+                            "
+                        ></textarea>
 
-                            <textarea
-                                name="address"
-                                required
-                                style="width:100%;padding:10px;min-height:80px;"
-                            ></textarea>
+                        <input
+                            type="hidden"
+                            name="items"
+                            id="checkout-items"
+                        >
 
-                            <input
-                                type="hidden"
-                                name="items"
-                                id="checkout-items"
-                            >
+                        <input
+                            type="hidden"
+                            name="total"
+                            id="checkout-total"
+                        >
 
-                            <input
-                                type="hidden"
-                                name="total"
-                                id="checkout-total"
-                            >
+                        <p style="color:#ffb9db;">
 
-                            <p style="color:#ffb9db;">
-                                TOTAL:
-                                ₹${total.toLocaleString("en-IN")}
-                            </p>
+                            TOTAL:
+                            ₹${total.toLocaleString("en-IN")}
 
-                            <button
-                                type="submit"
-                                style="
-                                    width:100%;
-                                    padding:12px;
-                                    font-weight:bold;
-                                    cursor:pointer;
-                                "
-                            >
-                                ★ PLACE ORDER ★
-                            </button>
+                        </p>
 
-                            <button
-                                type="button"
-                                id="cancel-checkout"
-                                style="
-                                    width:100%;
-                                    padding:10px;
-                                    margin-top:8px;
-                                    cursor:pointer;
-                                "
-                            >
-                                CANCEL
-                            </button>
+                        <button
+                            type="submit"
+                            style="
+                                width:100%;
+                                padding:12px;
+                                font-weight:bold;
+                                cursor:pointer;
+                            "
+                        >
+                            ★ PLACE ORDER ★
+                        </button>
 
-                        </div>
+                        <button
+                            type="button"
+                            id="cancel-checkout"
+                            style="
+                                width:100%;
+                                padding:10px;
+                                margin-top:8px;
+                                cursor:pointer;
+                            "
+                        >
+                            CANCEL
+                        </button>
 
                     </div>
 
-                `;
+                </div>
+
+            `;
 
 
-                /* SET HIDDEN VALUES */
+            /* SET HIDDEN VALUES */
 
-                const itemsInput =
-                    checkoutForm.querySelector(
-                        "#checkout-items"
-                    );
-
-                const totalInput =
-                    checkoutForm.querySelector(
-                        "#checkout-total"
-                    );
+            const itemsInput =
+                checkoutForm.querySelector(
+                    "#checkout-items"
+                );
 
 
-                if (itemsInput) {
-
-                    itemsInput.value =
-                        items;
-
-                }
+            const totalInput =
+                checkoutForm.querySelector(
+                    "#checkout-total"
+                );
 
 
-                if (totalInput) {
+            if (itemsInput) {
 
-                    totalInput.value =
-                        total;
+                itemsInput.value =
+                    items;
 
-                }
-
-
-                /* CANCEL */
-
-                const cancelButton =
-                    checkoutForm.querySelector(
-                        "#cancel-checkout"
-                    );
+            }
 
 
-                if (cancelButton) {
+            if (totalInput) {
 
-                    cancelButton.addEventListener(
-                        "click",
-                        function () {
+                totalInput.value =
+                    total;
 
-                            checkoutForm.remove();
-
-                        }
-                    );
-
-                }
+            }
 
 
-                /* ADD FORM */
+            /* CANCEL */
 
-                document.body.appendChild(
-                    checkoutForm
+            const cancelButton =
+                checkoutForm.querySelector(
+                    "#cancel-checkout"
+                );
+
+
+            if (cancelButton) {
+
+                cancelButton.addEventListener(
+                    "click",
+                    function () {
+
+                        checkoutForm.remove();
+
+                    }
                 );
 
             }
-        );
-
-    }
 
 
-    /* =====================================================
-       INITIAL CART
-    ====================================================== */
+            /* ADD FORM */
 
-    updateCart();
+            document.body.appendChild(
+                checkoutForm
+            );
+
+        }
+    );
+
+}
+
+
+/* =====================================================
+   INITIAL CART
+====================================================== */
+
+updateCart();
 
 </script>
-```
 
 </body>
 </html>
+```
